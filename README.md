@@ -26,7 +26,7 @@ shivaraj@dev:~$ cat about.md
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-Connect-2E86DE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivarajkengannavar/)
-[![Portfolio](https://img.shields.io/badge/-View_Work-1a1a2e?style=for-the-badge&logo=vercel&logoColor=white)](https://shivarajnkengannavar-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/-View_Work-1a1a2e?style=for-the-badge&logo=github&logoColor=white)](https://shivarajnkengannavar.github.io/PORTFOLIO/)
 [![Email](https://img.shields.io/badge/-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivarajnkengannavar@gmail.com)
 
 </div>
@@ -67,6 +67,16 @@ shivaraj@dev:~$ cat credentials.log
 <th>project</th>
 <th>stack</th>
 <th>notes</th>
+</tr>
+<tr>
+<td><b>📞 <a href="https://github.com/ShivarajNKengannavar/SIP_Autopsy">SIP Autopsy</a></b></td>
+<td><code>JavaScript · no dependencies</code></td>
+<td>Drop in a failed phone call, read in plain English what killed it. <a href="https://shivarajnkengannavar.github.io/SIP_Autopsy/">Try it live</a></td>
+</tr>
+<tr>
+<td><b>🎯 <a href="https://github.com/ShivarajNKengannavar/Lakshya">Lakshya</a></b></td>
+<td><code>Java 21 · Spring Boot · React · PostgreSQL · Kotlin</code></td>
+<td>Private job hunter that runs on your own computer and applies only with your approval. <a href="https://shivarajnkengannavar.github.io/Lakshya/">See it</a></td>
 </tr>
 <tr>
 <td><b>🏋️ FitTrack</b></td>
@@ -118,7 +128,7 @@ shivaraj@dev:~$ cat credentials.log
 |---|---|
 | 📧 Email | [shivarajnkengannavar@gmail.com](mailto:shivarajnkengannavar@gmail.com) |
 | 🔗 LinkedIn | [shivarajkengannavar](https://www.linkedin.com/in/shivarajkengannavar/) |
-| 💼 Portfolio | [shivarajnkengannavar-portfolio.vercel.app](https://shivarajnkengannavar-portfolio.vercel.app/) |
+| 💼 Portfolio | [shivarajnkengannavar.github.io/PORTFOLIO](https://shivarajnkengannavar.github.io/PORTFOLIO/) |
 | 💻 GitHub | [ShivarajNKengannavar](https://github.com/ShivarajNKengannavar) |
 
 </div>
