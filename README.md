@@ -84,9 +84,9 @@ shivaraj@dev:~$ cat credentials.log
 <td>Gym management platform — JWT auth, role dashboards, Redis rate limiting, CI/CD on Render</td>
 </tr>
 <tr>
-<td><b>🅿️ ParkIt</b></td>
+<td><b>🅿️ <a href="https://github.com/ShivarajNKengannavar/ParkIt">ParkIt</a></b></td>
 <td><code>React · TS · Capacitor · Leaflet</code></td>
-<td>Offline-first parking app — on-device storage, geofencing, AR compass, push alerts</td>
+<td>Saves where you parked, even with no signal, and points an arrow back to your car. <a href="https://shivarajnkengannavar.github.io/ParkIt/?demo">Try it live</a></td>
 </tr>
 <tr>
 <td><b>🔐 <a href="https://github.com/ShivarajNKengannavar/StegoShield">StegoShield</a></b></td>
