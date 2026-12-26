@@ -81,22 +81,17 @@ shivaraj@dev:~$ cat credentials.log
 <tr>
 <td><b>🏋️ FitTrack</b></td>
 <td><code>Node · Angular · PostgreSQL · Redis</code></td>
-<td>Gym management platform — JWT auth, role dashboards, Redis caching, CI/CD on Render</td>
-</tr>
-<tr>
-<td><b>⛓️ BhoomiSetu</b></td>
-<td><code>Solidity · Flask · MongoDB · Web3.js</code></td>
-<td>Blockchain land registry — Ethereum contracts, MetaMask, tamper-proof records</td>
+<td>Gym management platform — JWT auth, role dashboards, Redis rate limiting, CI/CD on Render</td>
 </tr>
 <tr>
 <td><b>🅿️ ParkIt</b></td>
 <td><code>React · TS · Capacitor · Leaflet</code></td>
-<td>Offline-first parking app — IndexedDB, geofencing, AR compass, push alerts</td>
+<td>Offline-first parking app — on-device storage, geofencing, AR compass, push alerts</td>
 </tr>
 <tr>
-<td><b>🔐 SecureStego</b></td>
+<td><b>🔐 <a href="https://github.com/ShivarajNKengannavar/StegoShield">StegoShield</a></b></td>
 <td><code>Python · Flask · RSA/AES-GCM · FFmpeg</code></td>
-<td>Dual-layer crypto + steganography across image/audio/video — 99% data integrity</td>
+<td>Hides encrypted files inside images, audio, video and text, and recovers them byte for byte</td>
 </tr>
 </table>
 
